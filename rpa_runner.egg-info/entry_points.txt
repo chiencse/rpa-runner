@@ -1,0 +1,2 @@
+[console_scripts]
+rpa-runner = rpa_runner.runner:main
